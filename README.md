@@ -1,5 +1,7 @@
 # uupdp-dataset-prompt-scanner
 
+[![CI](https://github.com/nazaa-arch/uupdp-dataset-prompt-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/uupdp-dataset-prompt-scanner/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 CLI Python **zero-dependency** untuk memindai file dataset (`CSV`, `JSON`, `JSONL`) maupun berkas `prompt` / `log` sebelum dikirim ke LLM atau server MCP, guna memastikan kepatuhan terhadap prinsip **minimisasi data UU No. 27 Tahun 2022 (UU PDP)**.
 
 ## Fitur Utama
