@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uupdp-dataset-prompt-scanner"
+version = "0.2.0"
+description = "Streaming PII, biometric/CCTV metadata, and UU PDP (UU No. 27/2022) data-minimization scanner & redactor for AI datasets, prompts, and logs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Muhammad Naza Firmansyah" },
+]
+keywords = ["uu-pdp", "indonesia", "pii", "scanner", "redaction", "sarif", "llm", "privacy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+uupdp = [
+    "uupdp-mcp-skill>=1.1.0,<2.0.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6.0",
+    "uupdp-mcp-skill>=1.1.0,<2.0.0",
+]
+
+[project.scripts]
+uupdp-scan = "pdp_scanner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nazaa-arch/uupdp-dataset-prompt-scanner"
+Repository = "https://github.com/nazaa-arch/uupdp-dataset-prompt-scanner"
+
+[tool.setuptools.packages.find]
+include = ["pdp_scanner*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
