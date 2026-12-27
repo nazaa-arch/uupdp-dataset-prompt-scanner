@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "uupdp-dataset-prompt-scanner"
-version = "0.2.0"
+version = "1.0.0"
 description = "Streaming PII, biometric/CCTV metadata, and UU PDP (UU No. 27/2022) data-minimization scanner & redactor for AI datasets, prompts, and logs."
 readme = "README.md"
 license = { text = "MIT" }
